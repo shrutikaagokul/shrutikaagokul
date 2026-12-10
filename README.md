@@ -6,7 +6,7 @@
 
 ## 02 / The human behind the code
 
-<img src="assets/about.gif" width="900" alt="About me" />
+<img src="assets/about.svg" width="900" alt="About me" />
 
 I'm a Computer Science undergraduate with a strong interest in Machine Learning, Artificial Intelligence, Data Science, and Web Development. I enjoy exploring how data and intelligent systems can be turned into practical applications, while also building and deploying full-stack web experiences.
 
