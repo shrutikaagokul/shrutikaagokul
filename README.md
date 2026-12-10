@@ -9,92 +9,96 @@
 </div>
 
 <div align="center">
-<img src="assets/chapter-03.svg" width="900" alt="Ideas brought to life" />
+<img src="assets/chapter-03.svg" width="900" alt="The Project Edit" />
 </div>
 
-<div align="center">
-<a href="https://github.com/shrutikaagokul/vigil-x"><img src="assets/vigil-x.svg" width="900" alt="vigil-x" /></a>
+*A collection of ideas turned into reality.*
+
+<div align="left">
+<a href="https://github.com/shrutikaagokul/vigil-x"><img src="assets/vigil-x.svg" width="900" alt="Vigil-X. — Healthcare Fraud Intelligence Platform" /></a>
 </div>
 
-ML risk scoring, rule-based detection, temporal and geographic intelligence, network analysis and GenAI investigation briefs.
+Healthcare fraud intelligence combining ML risk scoring, temporal and geographic analysis, network intelligence and GenAI investigation briefs.
 
-`Python · FastAPI · ML · Network Analysis · GenAI`
+<img src="assets/vigil-x-tags.svg" alt="Python, FastAPI, Machine Learning, GenAI, Network Analysis" />
 
-<div align="center">
-<a href="https://github.com/shrutikaagokul/vigil-x"><img src="assets/repository.svg" width="150" alt="Repository" /></a>
+<a href="https://github.com/shrutikaagokul/vigil-x"><img src="assets/vigil-x-source.svg" alt="Source code" /></a>
+
+<br />
+
+<div align="left">
+<a href="https://github.com/shrutikaagokul/resq-x"><img src="assets/resq-x.svg" width="900" alt="RESQ-X — Emergency Response &amp; Urban Simulation" /></a>
 </div>
 
-<div align="center">
-<a href="https://github.com/shrutikaagokul/resq-x"><img src="assets/resq-x.svg" width="900" alt="resq-x" /></a>
+AI-powered emergency response with a 3D urban environment, dynamic scenarios, intelligent agents and resource allocation.
+
+<img src="assets/resq-x-tags.svg" alt="Python, React, Three.js, FastAPI, AI Agents, SQLite" />
+
+<a href="https://github.com/shrutikaagokul/resq-x"><img src="assets/resq-x-source.svg" alt="Source code" /></a>
+
+<br />
+
+<div align="left">
+<a href="https://github.com/shrutikaagokul/ss-info-tve"><img src="assets/ss-info-tve.svg" width="900" alt="SS Info TVe — Media &amp; Advertising" /></a>
 </div>
 
-Interactive 3D city, AI-driven emergency scenarios, real-time response simulation and resource allocation.
+Full-stack business website for a media and advertising company, featuring database integration and visitor analytics.
 
-`Python · FastAPI · React · Three.js · AI Agents · SQLite`
+<img src="assets/ss-info-tve-tags.svg" alt="Next.js, TypeScript, Supabase" />
 
-<div align="center">
-<a href="https://github.com/shrutikaagokul/resq-x"><img src="assets/repository.svg" width="150" alt="Repository" /></a>
+<a href="https://ssinfotve.in"><img src="assets/ss-info-tve-live.svg" alt="Visit website" /></a> &nbsp; <a href="https://github.com/shrutikaagokul/ss-info-tve"><img src="assets/ss-info-tve-source.svg" alt="Source code" /></a>
+
+<br />
+
+<div align="left">
+<a href="https://github.com/shrutikaagokul/farmflow-ai"><img src="assets/farmflow-ai.svg" width="900" alt="FarmFlow AI — Multi-Agent Precision Agriculture" /></a>
 </div>
 
-<div align="center">
-<a href="https://github.com/shrutikaagokul/ss-info-tve"><img src="assets/ss-info-tve.svg" width="900" alt="ss-info-tve" /></a>
+A multi-agent AI system bringing specialised intelligent agents together for data-informed agricultural decisions.
+
+<img src="assets/farmflow-ai-tags.svg" alt="Python, FastAPI, React, AI/ML" />
+
+<a href="https://github.com/shrutikaagokul/farmflow-ai"><img src="assets/farmflow-ai-source.svg" alt="Source code" /></a>
+
+<br />
+
+<div align="left">
+<a href="https://github.com/shrutikaagokul/vigil"><img src="assets/vigil.svg" width="900" alt="VIGIL — Fraud Detection Engine &amp; Reviewer Console" /></a>
 </div>
 
-Business website with database integration and visitor analytics.
+Rule-based fraud detection with transaction velocity checks, unusual spending patterns, geographic anomalies, duplicate claims and explainable risk scoring.
 
-`Next.js · TypeScript · Supabase`
+<img src="assets/vigil-tags.svg" alt="Python, React, Risk Scoring" />
 
-<div align="center">
-<a href="https://github.com/shrutikaagokul/ss-info-tve"><img src="assets/repository.svg" width="150" alt="Repository" /></a> <a href="https://ssinfotve.in"><img src="assets/live.svg" width="150" alt="Live website" /></a>
+<a href="https://github.com/shrutikaagokul/vigil"><img src="assets/vigil-source.svg" alt="Source code" /></a>
+
+<br />
+
+<div align="left">
+<a href="https://github.com/shrutikaagokul/shalu-herbal"><img src="assets/shalu-herbal.svg" width="900" alt="Shalu Herbal — Beauty &amp; Wellness" /></a>
 </div>
 
-<div align="center">
-<a href="https://github.com/shrutikaagokul/farmflow-ai"><img src="assets/farmflow-ai.svg" width="900" alt="farmflow-ai" /></a>
+A responsive website for a Singapore-based beauty and wellness business, with integrated booking.
+
+<img src="assets/shalu-herbal-tags.svg" alt="React, JavaScript, Tailwind CSS" />
+
+<a href="https://www.shaluherbal.com"><img src="assets/shalu-herbal-live.svg" alt="Visit website" /></a> &nbsp; <a href="https://github.com/shrutikaagokul/shalu-herbal"><img src="assets/shalu-herbal-source.svg" alt="Source code" /></a>
+
+<br />
+
+<div align="left">
+<a href="https://github.com/shrutikaagokul/astromogana"><img src="assets/astromogana.svg" width="900" alt="AstroMogana — Stellar Astrology Consultation Centre" /></a>
 </div>
 
-Specialized AI agents support data-informed farming decisions.
+A responsive astrology consultation website with a premium editorial interface and consultation experience.
 
-`Python · FastAPI · React · AI/ML`
+<img src="assets/astromogana-tags.svg" alt="Next.js, TypeScript, React, Tailwind CSS" />
 
-<div align="center">
-<a href="https://github.com/shrutikaagokul/farmflow-ai"><img src="assets/repository.svg" width="150" alt="Repository" /></a>
-</div>
+<a href="https://astromogana.vercel.app"><img src="assets/astromogana-live.svg" alt="Visit website" /></a> &nbsp; <a href="https://github.com/shrutikaagokul/astromogana"><img src="assets/astromogana-source.svg" alt="Source code" /></a>
 
-<div align="center">
-<a href="https://github.com/shrutikaagokul/vigil"><img src="assets/vigil.svg" width="900" alt="vigil" /></a>
-</div>
+<br />
 
-Rule-based fraud detection and reviewer console with velocity checks, geographic anomalies, duplicate claims and explainable scoring.
-
-`Python · React · Risk Scoring`
-
-<div align="center">
-<a href="https://github.com/shrutikaagokul/vigil"><img src="assets/repository.svg" width="150" alt="Repository" /></a>
-</div>
-
-<div align="center">
-<a href="https://github.com/shrutikaagokul/shalu-herbal"><img src="assets/shalu-herbal.svg" width="900" alt="shalu-herbal" /></a>
-</div>
-
-Responsive website for a Singapore-based beauty services business with integrated booking.
-
-`React · JavaScript · Tailwind CSS`
-
-<div align="center">
-<a href="https://github.com/shrutikaagokul/shalu-herbal"><img src="assets/repository.svg" width="150" alt="Repository" /></a> <a href="https://www.shaluherbal.com"><img src="assets/live.svg" width="150" alt="Live website" /></a>
-</div>
-
-<div align="center">
-<a href="https://github.com/shrutikaagokul/astromogana"><img src="assets/astromogana.svg" width="900" alt="astromogana" /></a>
-</div>
-
-Responsive editorial website for an astrology consultation practice.
-
-`Next.js · TypeScript · React · Tailwind CSS`
-
-<div align="center">
-<a href="https://github.com/shrutikaagokul/astromogana"><img src="assets/repository.svg" width="150" alt="Repository" /></a> <a href="https://astromogana.vercel.app"><img src="assets/live.svg" width="150" alt="Live website" /></a>
-</div>
+<p align="center"><i>End of the collection — more stories in the making.</i></p>
 
 <div align="center">
 <img src="assets/milestones.svg" width="900" alt="Milestones that matter" />
