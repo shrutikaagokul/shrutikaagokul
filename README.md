@@ -70,7 +70,7 @@ Responsive editorial website for an astrology consultation practice.
 
 ## 04 / Milestones that matter
 
-<img src="assets/milestones.gif" width="900" alt="Milestones" />
+<img src="assets/milestones-hd.gif" width="900" alt="Milestones" />
 
 ## 05 / The tools behind the ideas
 
