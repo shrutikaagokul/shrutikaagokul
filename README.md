@@ -1,116 +1,91 @@
 <div align="center">
-  <img src="assets/hero.gif" alt="Shrutika Gokul — animated personal introduction" width="100%" />
+<img src="assets/hero.gif" width="900" alt="Shrutika Gokul — The Developer's Journal" />
 
-  <br />
-
-  Computer Science undergraduate exploring **Machine Learning, Artificial Intelligence, Data Science and Web Development.**
-
-  I enjoy exploring how data and intelligent systems can be turned into practical applications, while also building and deploying full-stack web experiences.
-
-  [LinkedIn](https://www.linkedin.com/in/shrutika-gokul-10a998314/) · [Email](mailto:gokulshrutika@gmail.com) · [Repositories](https://github.com/shrutikaagokul?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/shrutika-gokul-10a998314/) · [Repositories](https://github.com/shrutikaagokul?tab=repositories)
 </div>
 
----
+## 02 / The human behind the code
 
-## 01 / Selected work
+<img src="assets/about.gif" width="900" alt="About me" />
 
-### AI & Machine Learning
+I'm a Computer Science undergraduate with a strong interest in Machine Learning, Artificial Intelligence, Data Science, and Web Development. I enjoy exploring how data and intelligent systems can be turned into practical applications, while also building and deploying full-stack web experiences.
 
-<a href="https://github.com/shrutikaagokul/vigil-x"><img src="assets/vigil-x.gif" alt="Vigil-X" width="100%" /></a>
+## 03 / Ideas, brought to life
 
-Healthcare fraud intelligence platform integrating ML-based risk scoring, rule-based detection, temporal and geographic intelligence, network analysis, and GenAI-powered investigation briefs.
+<a href="https://github.com/shrutikaagokul/vigil-x"><img src="assets/vigil-x.gif" width="900" alt="Vigil-X" /></a>
 
-`Python` · `FastAPI` · `Machine Learning` · `Network Analysis` · `GenAI`
+ML risk scoring, rule-based detection, temporal and geographic intelligence, network analysis and GenAI investigation briefs.
+
+`Python · FastAPI · ML · Network Analysis · GenAI`
 
 [Repository](https://github.com/shrutikaagokul/vigil-x)
 
----
+<a href="https://github.com/shrutikaagokul/resq-x"><img src="assets/resq-x.gif" width="900" alt="RESQ-X" /></a>
 
-<a href="https://github.com/shrutikaagokul/vigil"><img src="assets/vigil.gif" alt="VIGIL" width="100%" /></a>
+Interactive 3D city, AI-driven emergency scenarios, real-time response simulation and resource allocation.
 
-Rule-based fraud detection with an interactive reviewer console, featuring transaction velocity checks, unusual spending patterns, geographic anomaly detection, and duplicate claim detection, with explainable risk scoring.
-
-`Python` · `Fraud Detection` · `Risk Scoring` · `React`
-
-[Repository](https://github.com/shrutikaagokul/vigil)
-
----
-
-<a href="https://github.com/shrutikaagokul/resq-x"><img src="assets/resq-x.gif" alt="RESQ-X" width="100%" /></a>
-
-An intelligent emergency-response simulation platform featuring a 3D interactive city, AI-driven decision-making, dynamic emergency scenarios, and real-time response simulation. Designed to explore optimized resource allocation and coordinated emergency management.
-
-`Python` · `FastAPI` · `React` · `Three.js` · `AI Agents` · `SQLite`
+`Python · FastAPI · React · Three.js · AI Agents · SQLite`
 
 [Repository](https://github.com/shrutikaagokul/resq-x)
 
----
+<a href="https://github.com/shrutikaagokul/ss-info-tve"><img src="assets/ss-info-tve.gif" width="900" alt="SS Info TVe" /></a>
 
-<a href="https://github.com/shrutikaagokul/farmflow-ai"><img src="assets/farmflow.gif" alt="FarmFlow AI" width="100%" /></a>
+Business website with database integration and visitor analytics.
 
-An AI-driven agriculture platform exploring how specialized agents can work together to support data-informed farming decisions.
+`Next.js · TypeScript · Supabase`
 
-`AI/ML` · `Python` · `FastAPI` · `React`
+[Repository](https://github.com/shrutikaagokul/ss-info-tve) · [Live website](https://ssinfotve.in)
+
+<a href="https://github.com/shrutikaagokul/farmflow-ai"><img src="assets/farmflow-ai.gif" width="900" alt="FarmFlow AI" /></a>
+
+Specialized AI agents support data-informed farming decisions.
+
+`Python · FastAPI · React · AI/ML`
 
 [Repository](https://github.com/shrutikaagokul/farmflow-ai)
 
----
+<a href="https://github.com/shrutikaagokul/vigil"><img src="assets/vigil.gif" width="900" alt="VIGIL" /></a>
 
-### Client & Full-Stack
+Rule-based fraud detection and reviewer console with velocity checks, geographic anomalies, duplicate claims and explainable scoring.
 
-<a href="https://github.com/shrutikaagokul/ss-info-tve"><img src="assets/ss-info-tve.gif" alt="SS Info TVe" width="100%" /></a>
+`Python · React · Risk Scoring`
 
-A modern business website built for a media and advertising company, with database integration and visitor analytics.
+[Repository](https://github.com/shrutikaagokul/vigil)
 
-`Next.js` · `TypeScript` · `Supabase`
+<a href="https://github.com/shrutikaagokul/shalu-herbal"><img src="assets/shalu-herbal.gif" width="900" alt="Shalu Herbal" /></a>
 
-[Repository](https://github.com/shrutikaagokul/ss-info-tve) · [Live site](https://ssinfotve.in)
+Responsive website for a Singapore-based beauty services business with integrated booking.
 
----
+`React · JavaScript · Tailwind CSS`
 
-<a href="https://github.com/shrutikaagokul/shalu-herbal"><img src="assets/shalu-herbal.gif" alt="Shalu Herbal" width="100%" /></a>
+[Repository](https://github.com/shrutikaagokul/shalu-herbal) · [Live website](https://www.shaluherbal.com)
 
-A responsive website developed for a Singapore-based beauty services business, combining its brand identity with an integrated booking experience.
+<a href="https://github.com/shrutikaagokul/astromogana"><img src="assets/astromogana.gif" width="900" alt="AstroMogana" /></a>
 
-`React` · `JavaScript` · `Tailwind CSS`
+Responsive editorial website for an astrology consultation practice.
 
-[Repository](https://github.com/shrutikaagokul/shalu-herbal) · [Live site](https://www.shaluherbal.com)
+`Next.js · TypeScript · React · Tailwind CSS`
 
----
+[Repository](https://github.com/shrutikaagokul/astromogana) · [Live website](https://astromogana.vercel.app)
 
-<a href="https://github.com/shrutikaagokul/astromogana"><img src="assets/astromogana.gif" alt="AstroMogana" width="100%" /></a>
+## 04 / Milestones that matter
 
-A premium responsive website developed for a real-world consultation practice, with a custom editorial interface and direct consultation experience.
+<img src="assets/milestones.gif" width="900" alt="Milestones" />
 
-`Next.js` · `TypeScript` · `React` · `Tailwind CSS`
+## 05 / The tools behind the ideas
 
-[Repository](https://github.com/shrutikaagokul/astromogana) · [Live site](https://astromogana.vercel.app)
+<img src="assets/skills.gif" width="900" alt="Technical toolkit" />
 
----
+## 06 / Beyond the classroom
 
-## 02 / Engineering toolkit
+<img src="assets/experience.gif" width="900" alt="Experience" />
 
-| Discipline | Technologies |
-| --- | --- |
-| Languages | Python · JavaScript · TypeScript |
-| Frontend | React · Next.js · Tailwind CSS · Three.js |
-| Backend & data | FastAPI · Supabase · SQLite |
-| Intelligence | Machine Learning · AI Agents · GenAI · Network Analysis |
+## 07 / The Commit Playground
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,tailwind,threejs,fastapi,supabase,sqlite&theme=dark" alt="Technology icons" />
-</div>
+<img src="assets/activity.svg" width="900" alt="Contribution statistics" />
+<img src="assets/cat.gif" width="900" alt="Contribution cat" />
+<img src="assets/skyline.png" width="900" alt="Contribution skyline" />
 
-## 03 / Activity in motion
+## 08 / The closing page
 
-<!-- After both workflows succeed, uncomment the two image lines below. -->
-<!-- <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution calendar" width="100%" /> -->
-<!-- <img src="https://raw.githubusercontent.com/shrutikaagokul/shrutikaagokul/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" /> -->
-
-[Explore my GitHub activity](https://github.com/shrutikaagokul)
-
----
-
-<div align="center">
-<img src="assets/footer.gif" alt="SG — Turning curiosity into things that work." width="100%" />
-</div>
+<img src="assets/footer.gif" width="900" alt="Shrutika Gokul — Turning curiosity into things that work" />
