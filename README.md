@@ -1,26 +1,30 @@
 <div align="center">
-<img src="assets/edit26-hero.svg" width="760" alt="Shrutika Gokul" />
+<img src="assets/edit26-hero.svg" width="100%" alt="Shrutika Gokul" />
 <br />
 <a href="https://leetcode.com/u/shru_gokul/"><img src="assets/edit26-leetcode.svg" width="135" alt="LeetCode" /></a> <a href="https://www.linkedin.com/in/shrutika-gokul-10a998314/"><img src="assets/edit26-linkedin.svg" width="135" alt="LinkedIn" /></a> <a href="https://github.com/shrutikaagokul?tab=repositories"><img src="assets/edit26-repositories.svg" width="135" alt="Repositories" /></a>
 </div>
 
-<br />
+<p align="center">
+<img src="assets/edit26-thread-divider.svg" width="100%" alt="" />
+</p>
 
 <div align="center">
-<img src="assets/edit26-about.svg" width="760" alt="The human behind the code" />
+<img src="assets/edit26-about.svg" width="100%" alt="The human behind the code" />
 </div>
 
-<br />
+<p align="center">
+<img src="assets/edit26-thread-divider.svg" width="100%" alt="" />
+</p>
 
 <div align="center">
-<img src="assets/edit26-chapter-03.svg" width="760" alt="The Project Edit" />
+<img src="assets/edit26-chapter-03.svg" width="100%" alt="The Project Edit" />
 </div>
 
-*A collection of ideas turned into reality.*
+<p align="left"><i>A collection of ideas turned into reality.</i></p>
 
-<div align="left">
-<a href="https://github.com/shrutikaagokul/vigil-x"><img src="assets/edit26-vigil-x.svg" width="760" alt="Vigil-X. — Healthcare Fraud Intelligence Platform" /></a>
-</div>
+<p align="left">
+<a href="https://github.com/shrutikaagokul/vigil-x"><img src="assets/edit26-vigil-x.svg" width="100%" alt="Vigil-X. — Healthcare Fraud Intelligence Platform" /></a>
+</p>
 
 Healthcare fraud intelligence combining ML risk scoring, temporal and geographic analysis, network intelligence and GenAI investigation briefs.
 
@@ -30,9 +34,9 @@ Healthcare fraud intelligence combining ML risk scoring, temporal and geographic
 
 <br />
 
-<div align="left">
-<a href="https://github.com/shrutikaagokul/resq-x"><img src="assets/edit26-resq-x.svg" width="760" alt="RESQ-X — Emergency Response &amp; Urban Simulation" /></a>
-</div>
+<p align="left">
+<a href="https://github.com/shrutikaagokul/resq-x"><img src="assets/edit26-resq-x.svg" width="100%" alt="RESQ-X — Emergency Response &amp; Urban Simulation" /></a>
+</p>
 
 AI-powered emergency response with a 3D urban environment, dynamic scenarios, intelligent agents and resource allocation.
 
@@ -42,9 +46,9 @@ AI-powered emergency response with a 3D urban environment, dynamic scenarios, in
 
 <br />
 
-<div align="left">
-<a href="https://github.com/shrutikaagokul/ss-info-tve"><img src="assets/edit26-ss-info-tve.svg" width="760" alt="SS Info TVe — Media &amp; Advertising" /></a>
-</div>
+<p align="left">
+<a href="https://github.com/shrutikaagokul/ss-info-tve"><img src="assets/edit26-ss-info-tve.svg" width="100%" alt="SS Info TVe — Media &amp; Advertising" /></a>
+</p>
 
 Full-stack business website for a media and advertising company, featuring database integration and visitor analytics.
 
@@ -54,9 +58,9 @@ Full-stack business website for a media and advertising company, featuring datab
 
 <br />
 
-<div align="left">
-<a href="https://github.com/shrutikaagokul/farmflow-ai"><img src="assets/edit26-farmflow-ai.svg" width="760" alt="FarmFlow AI — Multi-Agent Precision Agriculture" /></a>
-</div>
+<p align="left">
+<a href="https://github.com/shrutikaagokul/farmflow-ai"><img src="assets/edit26-farmflow-ai.svg" width="100%" alt="FarmFlow AI — Multi-Agent Precision Agriculture" /></a>
+</p>
 
 A multi-agent AI system bringing specialised intelligent agents together for data-informed agricultural decisions.
 
@@ -66,9 +70,9 @@ A multi-agent AI system bringing specialised intelligent agents together for dat
 
 <br />
 
-<div align="left">
-<a href="https://github.com/shrutikaagokul/vigil"><img src="assets/edit26-vigil.svg" width="760" alt="VIGIL — Fraud Detection Engine &amp; Reviewer Console" /></a>
-</div>
+<p align="left">
+<a href="https://github.com/shrutikaagokul/vigil"><img src="assets/edit26-vigil.svg" width="100%" alt="VIGIL — Fraud Detection Engine &amp; Reviewer Console" /></a>
+</p>
 
 Rule-based fraud detection with transaction velocity checks, unusual spending patterns, geographic anomalies, duplicate claims and explainable risk scoring.
 
@@ -78,9 +82,9 @@ Rule-based fraud detection with transaction velocity checks, unusual spending pa
 
 <br />
 
-<div align="left">
-<a href="https://github.com/shrutikaagokul/shalu-herbal"><img src="assets/edit26-shalu-herbal.svg" width="760" alt="Shalu Herbal — Beauty &amp; Wellness" /></a>
-</div>
+<p align="left">
+<a href="https://github.com/shrutikaagokul/shalu-herbal"><img src="assets/edit26-shalu-herbal.svg" width="100%" alt="Shalu Herbal — Beauty &amp; Wellness" /></a>
+</p>
 
 A responsive website for a Singapore-based beauty and wellness business, with integrated booking.
 
@@ -90,9 +94,9 @@ A responsive website for a Singapore-based beauty and wellness business, with in
 
 <br />
 
-<div align="left">
-<a href="https://github.com/shrutikaagokul/astromogana"><img src="assets/edit26-astromogana.svg" width="760" alt="AstroMogana — Stellar Astrology Consultation Centre" /></a>
-</div>
+<p align="left">
+<a href="https://github.com/shrutikaagokul/astromogana"><img src="assets/edit26-astromogana.svg" width="100%" alt="AstroMogana — Stellar Astrology Consultation Centre" /></a>
+</p>
 
 A responsive astrology consultation website with a premium editorial interface and consultation experience.
 
@@ -104,14 +108,20 @@ A responsive astrology consultation website with a premium editorial interface a
 
 <p align="center"><i>End of the collection — more stories in the making.</i></p>
 
+<p align="center">
+<img src="assets/edit26-thread-divider.svg" width="100%" alt="" />
+</p>
+
 <div align="center">
-<img src="assets/edit26-milestones.svg" width="760" alt="Milestones that matter" />
+<img src="assets/edit26-milestones.svg" width="100%" alt="Milestones that matter" />
 </div>
 
-<br />
+<p align="center">
+<img src="assets/edit26-thread-divider.svg" width="100%" alt="" />
+</p>
 
 <div align="center">
-<img src="assets/edit26-chapter-05.svg" width="760" alt="The tools behind the ideas" />
+<img src="assets/edit26-chapter-05.svg" width="100%" alt="The tools behind the ideas" />
 </div>
 
 <br />
@@ -123,26 +133,32 @@ A responsive astrology consultation website with a premium editorial interface a
 <br />
 
 <div align="center">
-<img src="assets/edit26-toolkit.svg" width="760" alt="Technology categories" />
+<img src="assets/edit26-toolkit.svg" width="100%" alt="Technology categories" />
+</div>
+
+<p align="center">
+<img src="assets/edit26-thread-divider.svg" width="100%" alt="" />
+</p>
+
+<div align="center">
+<img src="assets/edit26-chapter-06.svg" width="100%" alt="The commit playground" />
 </div>
 
 <br />
 
 <div align="center">
-<img src="assets/edit26-chapter-06.svg" width="760" alt="The commit playground" />
+<img src="https://raw.githubusercontent.com/shrutikaagokul/shrutikaagokul/main/assets/edit26-activity.svg?v=2" width="100%" alt="activity" />
+<br /><br />
+<img src="https://raw.githubusercontent.com/shrutikaagokul/shrutikaagokul/main/assets/edit26-cat.svg?v=2" width="100%" alt="cat" />
+<br /><br />
+<img src="https://raw.githubusercontent.com/shrutikaagokul/shrutikaagokul/main/assets/edit26-skyline.svg?v=2" width="100%" alt="skyline" />
 </div>
 
-<br />
+<p align="center">
+<img src="assets/edit26-thread-divider.svg" width="100%" alt="" />
+</p>
 
 <div align="center">
-<img src="assets/edit26-activity.svg" width="760" alt="activity" />
-<img src="assets/edit26-cat.svg" width="760" alt="cat" />
-<img src="assets/edit26-skyline.svg" width="760" alt="skyline" />
-</div>
-
-<br />
-
-<div align="center">
-<img src="assets/edit26-footer.svg" width="760" alt="The closing page" />
+<img src="assets/edit26-footer.svg" width="100%" alt="The closing page" />
 </div>
 
